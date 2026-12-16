@@ -52,7 +52,7 @@
 		/mob/living/carbon/human/species/goblin/npc/ambush/moon = 40,
 		/mob/living/simple_animal/hostile/retaliate/rogue/troll = 15)
 	deathsight_message = "deep, dark and mushroom filled caverns"
-	
+
 /area/rogue/under/underdark/rockhill/east
 	name = "Eastern Underdark"
 
@@ -109,3 +109,11 @@
 				/mob/living/simple_animal/hostile/retaliate/rogue/ooze_blob = 20
 	)
 	deathsight_message = "deep, dark and mushroom filled caverns"
+
+/area/rogue/under/church/baotha
+	name = "Temple of Baotha"
+	icon_state = "baotha"
+	first_time_text = "Temple of Baotha"
+	droning_sound = 'sound/music/area/bath.ogg'
+	droning_sound_dusk = null
+	droning_sound_night = null
